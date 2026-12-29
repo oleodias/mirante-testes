@@ -1,0 +1,20 @@
+{
+  "name": "mirante-testes-mobile",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Embrulha o index.html do Mirante em um app, só para testar em celulares virtuais.",
+  "type": "module",
+  "scripts": {
+    "copiar": "node copiar.mjs",
+    "build": "node copiar.mjs",
+    "sync": "node copiar.mjs && cap sync"
+  },
+  "dependencies": {
+    "@capacitor/android": "6.2.4",
+    "@capacitor/core": "6.2.4",
+    "@capacitor/ios": "6.2.4"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "6.2.4"
+  }
+}
